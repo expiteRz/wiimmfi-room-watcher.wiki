@@ -17,7 +17,7 @@
             "guest_name": "no name", // it store here if guest exists
             "vr": 5000,
             "br": 5000,
-            "role": "host",
+            "role": "host", // "host", "guest", "viewer", "connect"
             "finish_times": [ -1 ] // (value / 1000) will seconds // if guest exists it will store 2 values
         }
     ]
