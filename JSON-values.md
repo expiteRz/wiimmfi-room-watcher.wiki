@@ -1,3 +1,4 @@
+All values retrieved from [Wiimmfi](https://wiimmfi.de/stats/mkwx) and transform them to easy-read
 ```jsonc
 {
     "status": "success",
