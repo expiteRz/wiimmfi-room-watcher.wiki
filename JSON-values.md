@@ -1,5 +1,6 @@
 All values retrieved from [Wiimmfi](https://wiimmfi.de/stats/mkwx) and transform them to easy-read
 ```jsonc
+// Since commit 6afafe50e0abb953067c79c5cebe7939b9814340
 {
     "status": "success",
     "id": "room id",
