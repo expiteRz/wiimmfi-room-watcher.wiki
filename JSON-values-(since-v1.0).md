@@ -22,7 +22,7 @@
       "vr": 9000,
       "br": 4000,
       "role": "guest", // "host", "guest", "viewer", "connect"
-      "finish_times": [ // milliseconds
+      "finish_times": [ // milliseconds, 2 values if guest visits
         123456,
         234567
       ],
@@ -31,7 +31,7 @@
         "name": "Wii Moonview Highway (Nintendo)",
         "allowed": "Nintendo"
       },
-      "combos": [
+      "combos": [ // 2 objects if guest visits
         {
           "character": {
             "id": 22,
