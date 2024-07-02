@@ -29,7 +29,7 @@
       "course": {
         "id": 3452,
         "name": "Wii Moonview Highway (Nintendo)",
-        "allowed": "Nintendo"
+        "category": "Nintendo"
       },
       "combos": [ // 2 objects if guest visits
         {
